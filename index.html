@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasan Güloğlu · Sosyal Medya Tasarımcısı</title>
+<meta name="claude:search" content="Sosyal medya tasarımcısı portfolyo sitesi. Girişte telefon ekranında Instagram profili gibi dizilmiş post tasarımları, ardından referans kurumlar, yana kayan öne çıkan projeler carousel'i, filtrelenebilir iş galerisi, hizmetler ve iletişim bölümü var. Beyaz zemin, koyu yazı ve turuncu vurgu rengi.">
+<meta name="description" content="Hasan Güloğlu — eğitim kurumları, etkinlikler ve markalar için sosyal medya, afiş ve kurumsal tasarım.">
+<meta property="og:title" content="Hasan Güloğlu · Sosyal Medya Tasarımcısı">
+<meta property="og:description" content="Instagram postları, carousel'ler, afişler ve kurumsal tasarımlar.">
+<meta property="og:image" content="img/czu-neurodiversity.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* VOICE: kendinden emin, temiz, stüdyo işi
+     IDEA: bir Instagram profili — işler telefonda akıyormuş gibi
+     PICTURE: girişte gerçek postlarla dolu telefon ekranı
+     COLOUR & TYPE: beyaz + koyu mürekkep + tek turuncu vurgu; Archivo başlık, Inter metin
+     LAYOUT: giriş, referanslar, 3 vaka, galeri, hizmetler, iletişim bandı */
+  :root{--bg:#fff;--soft:#f5f4f2;--ink:#141414;--muted:#6b6b6b;--line:#e8e6e3;--accent:#ff5a1f;--accent-d:#e44a12}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+  .kicker{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:14px}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+  .btn.dark{background:var(--ink);color:#fff}
+  .btn.dark:hover{background:var(--accent)}
+  .btn.line{border:1.5px solid var(--ink)}
+  .btn.line:hover{background:var(--ink);color:#fff}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+  .top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .top.scrolled{border-color:var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:800;font-size:18px;text-decoration:none}
+  .mark{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800}
+  .top nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+  .top nav a{text-decoration:none;color:var(--muted)}
+  .top nav a:hover{color:var(--ink)}
+  .top .btn{min-height:42px;padding:0 18px;font-size:14px}
+  @media (max-width:820px){.top nav{display:none}}
+</style>
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="brand"><span class="mark">HG</span>Hasan Güloğlu</a>
+    <nav><a href="#vakalar">Projeler</a><a href="#isler">Tüm işler</a><a href="#hizmetler">Hizmetler</a><a href="#hakkimda">Hakkımda</a></nav>
+    <a href="#iletisim" class="btn dark">Teklif al</a>
+  </div>
+</header>
+
+<style>
+  .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;padding-block:64px 88px}
+  .status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;margin-bottom:26px}
+  .status i{width:8px;height:8px;border-radius:50%;background:#22b36b;box-shadow:0 0 0 4px rgba(34,179,107,.15)}
+  .hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800}
+  .hero h1 span{color:var(--accent)}
+  .hero p{font-size:19px;color:var(--muted);max-width:540px;margin:24px 0 34px}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .phone-wrap{position:relative;display:flex;justify-content:center}
+  .phone-wrap::before{content:"";position:absolute;inset:8% -6% 4% 10%;background:var(--accent);border-radius:40px;transform:rotate(6deg);opacity:.95}
+  .phone{position:relative;width:min(340px,100%);background:#fff;border:10px solid var(--ink);border-radius:44px;padding:18px 12px 14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.45);transform:rotate(-3deg)}
+  .phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:var(--ink);border-radius:20px}
+  .ig-head{display:flex;align-items:center;gap:14px;padding:22px 6px 12px}
+  .ig-ava{width:58px;height:58px;border-radius:50%;padding:3px;background:conic-gradient(var(--accent),#ffb347,var(--accent));flex:none}
+  .ig-ava b{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ink);color:#fff;border:3px solid #fff;font-family:Archivo,Inter,system-ui,sans-serif;font-size:16px}
+  .ig-stats{display:flex;gap:14px;font-size:12px;color:var(--muted);text-align:center}
+  .ig-stats strong{display:block;color:var(--ink);font-size:14px}
+  .ig-name{padding:0 6px 10px;font-size:13px;line-height:1.4}
+  .ig-name strong{display:block}
+  .ig-name span{color:var(--muted)}
+  .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+  .ig-grid img{aspect-ratio:4/5;width:100%;object-fit:cover;object-position:top}
+  @media (max-width:900px){.hero{grid-template-columns:1fr;gap:48px;padding-top:40px}.phone-wrap{max-width:360px;margin:0 auto}.phone-wrap::before{inset:8% 2% 4% 12%}}
+</style>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="status"><i></i>Yeni projelere açığım</div>
+    <h1>Akışta <span>durduran</span> sosyal medya tasarımları.</h1>
+    <p>Eğitim kurumları, etkinlikler ve markalar için Instagram postları, carousel'ler, afişler ve kurumsal görseller tasarlıyorum. Net bir mesaj, tutarlı bir görünüm.</p>
+    <div class="cta">
+      <a href="#iletisim" class="btn dark">Projeni konuşalım →</a>
+      <a href="#vakalar" class="btn line">İşlerimi gör</a>
+    </div>
+  </div>
+  <div class="phone-wrap" aria-hidden="true">
+    <div class="phone">
+      <div class="ig-head">
+        <div class="ig-ava"><b>HG</b></div>
+        <div class="ig-stats"><div><strong>11</strong>proje</div><div><strong>3</strong>alan</div><div><strong>İzmir</strong>konum</div></div>
+      </div>
+      <div class="ig-name"><strong>hasanguloglu</strong><span>Sosyal medya & grafik tasarım</span></div>
+      <div class="ig-grid" id="igGrid"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .clients{border-block:1px solid var(--line);padding:26px 0}
+  .clients .wrap{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap}
+  .clients small{color:var(--muted);font-size:14px;flex:none}
+  .clients ul{display:flex;flex-wrap:wrap;gap:12px 36px;list-style:none;font-family:Archivo,Inter,system-ui,sans-serif;font-weight:700;font-size:17px;color:#3a3a3a}
+</style>
+<div class="clients">
+  <div class="wrap">
+    <small>Tasarım yaptığım yapılar</small>
+    <ul><li>İEÜ İşletme Fakültesi</li><li>IBSEN Network</li><li>Bir-iz Dergisi</li><li>BrandCraftİEÜ</li><li>İktisat Tarihi Seminerleri</li></ul>
+  </div>
+</div>
+
+<style>
+  .sec{padding-top:110px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+  .sec-head h2{font-size:clamp(32px,4vw,48px);font-weight:800}
+  .sec-head p{color:var(--muted);max-width:420px}
+  .car-nav{display:flex;align-items:center;gap:10px}
+  .car-nav span{font-size:14px;color:var(--muted);min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+  .car-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+  .car-nav button:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
+  .car-nav button:disabled{opacity:.35;cursor:default}
+  .track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none;outline:none}
+  .track::-webkit-scrollbar{display:none}
+  .slide{flex:0 0 min(880px,86%);scroll-snap-align:start;min-width:0}
+  .shots{background:var(--soft);border-radius:24px;padding:clamp(20px,3.5vw,44px);display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(10px,2vw,20px);align-items:center;aspect-ratio:16/9;cursor:pointer}
+  .shots img{border-radius:8px;box-shadow:0 18px 36px -20px rgba(0,0,0,.4);max-height:100%;width:100%;object-fit:contain;transition:transform .3s}
+  .shots:hover img{transform:translateY(-4px)}
+  .shots:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+  .slide-body{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;margin-top:22px}
+  .slide h3{font-size:clamp(22px,2.4vw,28px);font-weight:800}
+  .tags{display:flex;gap:6px;flex-wrap:wrap}
+  .tags span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#555}
+  .slide .lead{color:var(--muted);margin-top:8px;max-width:640px}
+  .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45}
+  .meta b{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:3px}
+  .progress{height:2px;background:var(--line);margin-top:32px;border-radius:2px;overflow:hidden}
+  .progress i{display:block;height:100%;background:var(--ink);transition:width .3s}
+  @media (max-width:640px){.slide{flex-basis:90%}.meta{grid-template-columns:1fr;gap:10px}.shots{aspect-ratio:4/3}}
+</style>
+<section class="wrap sec" id="vakalar">
+  <div class="sec-head">
+    <h2>Öne çıkan projeler</h2>
+    <div class="car-nav"><button id="cPrev" aria-label="Önceki proje">←</button><span id="cCount">1 / 3</span><button id="cNext" aria-label="Sonraki proje">→</button></div>
+  </div>
+  <div class="track" id="cases" tabindex="0" aria-label="Öne çıkan projeler, yana kaydırın"></div>
+  <div class="progress"><i id="cBar"></i></div>
+</section>
+
+<style>
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+  .filters button{font:inherit;font-weight:500;font-size:14px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+  .filters button:hover{color:var(--ink);border-color:#bbb}
+  .filters button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px}
+  .card{background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+  .card .thumb{aspect-ratio:4/5;overflow:hidden;background:var(--soft);border-radius:12px;position:relative}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+  .card:hover .thumb img{transform:scale(1.03)}
+  .card:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:12px}
+  .badge{position:absolute;bottom:10px;left:10px;background:rgba(255,255,255,.94);font-size:12px;font-weight:500;padding:3px 9px;border-radius:999px}
+  .card h3{font-family:Inter;font-size:15px;font-weight:600;letter-spacing:0;margin-top:12px;line-height:1.3}
+  .card small{color:var(--muted);font-size:13.5px}
+  .card.hide{display:none}
+  .card.wide{grid-column:span 2}
+  .card.wide .thumb{aspect-ratio:8/5;background:#000}
+  .card .thumb video{width:100%;height:100%;object-fit:cover;display:block}
+  .shots video{width:100%;border-radius:8px;box-shadow:0 18px 36px -20px rgba(0,0,0,.4);display:block}
+  @media (max-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}}
+</style>
+<section class="wrap sec" id="isler">
+  <div class="sec-head">
+    <h2>Tüm işler</h2>
+    <p>Sosyal medyadan basılı işlere ve logolara kadar seçili tasarımlar.</p>
+  </div>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">Tümü</button>
+    <button data-f="sosyal">Sosyal Medya</button>
+    <button data-f="basili">Afiş & Basılı</button>
+    <button data-f="kimlik">Logo, Dergi & Kurumsal</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+  .svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .svc div{background:var(--soft);border-radius:20px;padding:28px 24px}
+  .svc .n{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:800;color:var(--accent);font-size:15px}
+  .svc h3{font-size:21px;font-weight:700;margin:40px 0 8px}
+  .svc p{color:var(--muted);font-size:15px}
+  .flow{display:flex;flex-wrap:wrap;gap:10px 0;margin-top:28px;font-size:15px;color:var(--muted)}
+  .flow b{color:var(--ink);font-weight:600}
+  .flow span:not(:last-child)::after{content:"→";margin:0 14px;color:#bbb}
+  @media (max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.svc{grid-template-columns:1fr}.svc h3{margin-top:20px}}
+</style>
+<section class="wrap sec" id="hizmetler">
+  <div class="sec-head">
+    <h2>Neler tasarlıyorum?</h2>
+    <p>Tek bir duyuru da olabilir, düzenli bir içerik akışı da. İhtiyacınıza göre birlikte planlarız.</p>
+  </div>
+  <div class="svc">
+    <div><span class="n">01</span><h3>Instagram postları</h3><p>Tek görselli postlar, carousel'ler, duyuru ve etkinlik görselleri.</p></div>
+    <div><span class="n">02</span><h3>Story ve kapaklar</h3><p>Story serileri, öne çıkan kapakları ve Reels kapak görselleri.</p></div>
+    <div><span class="n">03</span><h3>Afiş ve broşür</h3><p>Etkinlik afişleri, tanıtım broşürleri, davetiye ve sertifikalar.</p></div>
+    <div><span class="n">04</span><h3>Logo ve şablon seti</h3><p>Logo, renk paleti ve Canva'da düzenlenebilir sosyal medya şablonları.</p></div>
+  </div>
+  <div class="flow"><span><b>Brief</b> ile ihtiyacı konuşuruz</span><span><b>Taslak</b> sunarım</span><span><b>Revizyonla</b> netleştiririz</span><span><b>Teslim:</b> paylaşıma hazır dosyalar</span></div>
+</section>
+
+<style>
+  .about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+  .about h2{font-size:clamp(32px,4vw,48px);font-weight:800}
+  .about p{color:#444;font-size:17px;margin-bottom:16px}
+  .about ul{list-style:none;margin-top:24px;border-top:1px solid var(--line)}
+  .about li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .about li span{color:var(--muted)}
+  @media (max-width:860px){.about{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="wrap sec" id="hakkimda">
+  <div class="about">
+    <div><p class="kicker">Hakkımda</p><h2>Merhaba, ben Hasan.</h2></div>
+    <div>
+      <p>2022'den beri araştırma görevlisiyim; 2024'ten bu yana İzmir Ekonomi Üniversitesi İşletme Fakültesi'nde çalışıyorum. Bir yandan da Ege Üniversitesi'nde İktisat Tarihi alanında doktoramı sürdürüyorum.</p>
+      <p>Akademik işlerin yanında fakültenin görsel iletişiminde aktif rol alıyorum: seminer duyurularından etkinlik afişlerine, logo çalışmalarından fakülte dergisi Bir-iz'e kadar pek çok işin tasarımını üstlendim. Farklı AB projelerinde görev almak da bana çok paydaşlı ekiplerle, uluslararası bir dille ve sıkı takvimlerle çalışmayı öğretti.</p>
+      <p>Bu deneyimi şimdi serbest projelerde değerlendiriyorum. Küçük işletmelerin, girişimlerin ve etkinliklerin sosyal medyada düzenli, tutarlı ve dikkat çekici görünmesine yardım ediyorum.</p>
+      <ul>
+        <li>İzmir Ekonomi Üniversitesi<span>Araştırma Görevlisi · 2024–</span></li>
+        <li>Araştırma görevliliği<span>2022'den beri</span></li>
+        <li>Ege Üniversitesi<span>İktisat Tarihi · Doktora (devam)</span></li>
+        <li>AB projeleri<span>Proje ekiplerinde görev</span></li>
+        <li>Bir-iz Dergisi<span>Genel Yayın Yönetmeni</span></li>
+        <li>Araçlar<span>Canva</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact{margin:120px 0 0;background:var(--accent);color:#fff}
+  .contact .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end}
+  .contact h2{font-size:clamp(40px,6vw,76px);font-weight:800}
+  .contact p{font-size:18px;opacity:.92;margin:18px 0 0;max-width:480px}
+  .contact .links{display:flex;flex-direction:column;gap:12px}
+  .contact .btn{justify-content:space-between;background:#fff;color:var(--ink)}
+  .contact .btn:hover{background:var(--ink);color:#fff}
+  .contact .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+  .contact .btn.ghost:hover{background:#fff;color:var(--ink)}
+  footer{background:var(--ink);color:#aaa;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:24px;padding-bottom:24px}
+  @media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+</main>
+<section class="contact" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2>Bir sonraki postunuzu birlikte tasarlayalım.</h2>
+      <p>Projenizi, tarihinizi ve aklınızdaki tarzı kısaca yazın; size dönüş yapayım.</p>
+    </div>
+    <div class="links">
+      <a class="btn" href="mailto:ac.hasanguloglu@gmail.com?subject=Tasar%C4%B1m%20projesi">ac.hasanguloglu@gmail.com <span>→</span></a>
+      <a class="btn ghost" href="https://instagram.com/hasanguloglu" target="_blank" rel="noopener">Instagram · @hasanguloglu <span>↗</span></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Hasan Güloğlu</span><span>Sosyal medya & grafik tasarım · İzmir</span></div></footer>
+
+<style>
+  .lb{position:fixed;inset:0;background:rgba(18,18,18,.95);z-index:50;display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px}
+  .lb.open{display:flex}
+  .lb img,.lb video{max-height:80vh;max-width:min(92vw,920px);object-fit:contain;border-radius:8px}
+  .lb .cap{margin-top:16px;text-align:center;color:#fff;font-size:15px}
+  .lb .cap b{font-weight:600;display:block}
+  .lb .cap span{color:#aaa;font-size:14px}
+  .lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+  .lb button:hover{background:var(--accent)}
+  .lb .x{top:16px;right:16px;font-size:18px}
+  .lb .prev{left:16px;top:50%;transform:translateY(-50%)}
+  .lb .next{right:16px;top:50%;transform:translateY(-50%)}
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+  .dots i{width:6px;height:6px;border-radius:50%;background:#555}
+  .dots i.on{background:#fff}
+  @media (max-width:560px){.lb .prev,.lb .next{top:auto;bottom:16px;transform:none}}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Görsel önizleme">
+  <button class="x" aria-label="Kapat">✕</button>
+  <button class="prev" aria-label="Önceki">‹</button>
+  <img id="lbImg" alt="">
+  <video id="lbVid" controls autoplay muted loop playsinline style="display:none"></video>
+  <div class="cap"><b id="lbTitle"></b><span id="lbSub"></span><div class="dots" id="lbDots"></div></div>
+  <button class="next" aria-label="Sonraki">›</button>
+</div>
+
+<script>
+{
+const projects = [
+  {t:"IBSEN Global Seminars", s:"Instagram post serisi", c:"sosyal", img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"]},
+  {t:"Neurodiversity at the Workplace", s:"Instagram postu", c:"sosyal", img:["img/czu-neurodiversity.jpg"]},
+  {t:"Precalculus Dersi Başlıyor", s:"Instagram duyurusu", c:"sosyal", img:["img/precalculus.jpg"]},
+  {t:"Bir-iz 8. Sayı Ekip Çağrısı", s:"Instagram postu", c:"sosyal", img:["img/biriz-cagri.jpg"]},
+  {t:"Bir-iz Söyleşi Duyurusu", s:"Instagram postu", c:"sosyal", img:["img/biriz-insta.jpg"]},
+  {t:"BUS495 Ders Afişleri", s:"Afiş serisi", c:"basili", img:["img/bus495-3.jpg","img/bus495-2.jpg","img/bus495-1.jpg"]},
+  {t:"BrandCraftİEÜ 2026", s:"Etkinlik afişi", c:"basili", img:["img/brandcraft-2026.jpg"]},
+  {t:"Dönem Sonu Etkinliği", s:"Etkinlik duyurusu", c:"basili", img:["img/donem-sonu-etkinligi.jpg"]},
+  {t:"Bir-iz Dergisi · Sayı 7", s:"Dergi kapağı ve editoryal tasarım", c:"kimlik", img:["img/biriz-dergi-kapak.jpg"]},
+  {t:"İktisat Tarihi Seminerleri", s:"Logo tasarımı", c:"kimlik", img:["img/logo-iktisat.jpg","img/logo-iktisat-yatay.jpg"], fit:"contain"},
+  {t:"BrandCraftİEÜ 2027", s:"Ekran animasyonu", c:"kimlik", img:["img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", fit:"center"},
+];
+
+const cases = [
+  {t:"Bir-iz Dergisi", lead:"İşletme Fakültesi öğrencilerinin çıkardığı dergi. 7. sayı \"Yapay Zeka ve İnsan\" temasıyla yayımlandı.",
+   d:[["İhtiyaç","Dergiye kimlik kazandıracak kapak ve sayfa düzeni, sosyal medyada sayıyı duyuracak postlar"],["Rolüm","Genel yayın yönetmeni; kapak, iç sayfa ve Instagram tasarımları"],["Çıktılar","120+ sayfalık dergi, söyleşi duyuruları, yeni sayı ekip çağrısı"]],
+   tags:["Editoryal","Instagram","Kapak"], img:["img/biriz-dergi-kapak.jpg","img/biriz-insta.jpg","img/biriz-cagri.jpg"]},
+  {t:"BrandCraftİEÜ", lead:"Liseler arası pazarlama simülasyonu etkinliği için kampanya görselleri.",
+   d:[["İhtiyaç","Lise öğrencilerine hitap eden, enerjik ve akılda kalan bir etkinlik dili"],["Rolüm","Afiş ve kampüs ekranları için hareketli görsel tasarımı"],["Çıktılar","2026 etkinlik afişi, 2027 ekran animasyonu"]],
+   tags:["Etkinlik","Afiş","Animasyon"], img:["img/brandcraft-2026.jpg","img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", cols:"minmax(0,1fr) minmax(0,2.4fr)"},
+  {t:"IBSEN Global Seminars", lead:"Uluslararası üniversite ağı IBSEN'in çevrim içi seminer ve atölye serisi.",
+   d:[["İhtiyaç","Çok sayıda konuşmacı, tarih ve partner logosunu tek bakışta okunur kılmak"],["Rolüm","Instagram post serisinin tasarımı"],["Çıktılar","Seminer ve girişimcilik atölyesi duyuruları"]],
+   tags:["Instagram","Seri","İngilizce"], img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"]},
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const isVid = u => u.endsWith(".mp4");
+
+document.getElementById("igGrid").innerHTML = ["czu-neurodiversity","precalculus","biriz-cagri","ibsen-global-1","brandcraft-2026","biriz-insta","ibsen-global-2","donem-sonu-etkinligi","bus495-3"]
+  .map(n => `<img src="img/${n}.jpg" alt="">`).join("");
+
+document.getElementById("cases").innerHTML = cases.map((c, i) => {
+  const media = c.img.map(u => isVid(u) ? `<video class="auto" muted loop playsinline preload="none" poster="${c.poster}" data-src="${u}"></video>` : `<img loading="lazy" src="${u}" alt="">`).join("");
+  return `<article class="slide">
+    <div class="shots" style="${c.cols ? `grid-template-columns:${c.cols}` : `--n:${c.img.length}`}" data-case="${i}" role="button" tabindex="0" aria-label="${esc(c.t)} görsellerini aç">${media}</div>
+    <div class="slide-body"><h3>${esc(c.t)}</h3><div class="tags">${c.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+    <p class="lead">${esc(c.lead)}</p>
+    <div class="meta">${c.d.map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join("")}</div>
+  </article>`;
+}).join("");
+
+const track = document.getElementById("cases"), cPrev = document.getElementById("cPrev"), cNext = document.getElementById("cNext");
+const slides = [...track.children];
+function curSlide(){ const x = track.scrollLeft; let best = 0, d = Infinity; slides.forEach((s, k) => { const dd = Math.abs(s.offsetLeft - track.offsetLeft - x); if (dd < d) { d = dd; best = k; } }); return best; }
+function goSlide(k){ k = Math.max(0, Math.min(slides.length - 1, k)); track.scrollTo({left: slides[k].offsetLeft - track.offsetLeft}); }
+function syncCar(){
+  const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+  const k = atEnd ? slides.length - 1 : curSlide();
+  document.getElementById("cCount").textContent = `${k+1} / ${slides.length}`;
+  document.getElementById("cBar").style.width = `${(k+1) / slides.length * 100}%`;
+  cPrev.disabled = track.scrollLeft < 4; cNext.disabled = atEnd;
+}
+cPrev.onclick = () => goSlide(curSlide() - 1);
+cNext.onclick = () => goSlide(curSlide() + 1);
+track.addEventListener("scroll", syncCar, {passive:true});
+track.addEventListener("keydown", e => { if (e.target !== track) return; if (e.key === "ArrowRight") { e.preventDefault(); cNext.click(); } if (e.key === "ArrowLeft") { e.preventDefault(); cPrev.click(); } });
+addEventListener("resize", syncCar);
+syncCar();
+
+const grid = document.getElementById("grid");
+grid.innerHTML = projects.map((p, i) => {
+  const st = p.fit==="contain" ? 'style="object-fit:contain;background:#fff;padding:18px"' : p.fit==="center" ? 'style="object-position:center"' : '';
+  const badge = p.poster ? '<span class="badge">▶ Video</span>' : p.img.length>1 ? `<span class="badge">${p.img.length} görsel</span>` : "";
+  const vis = p.poster ? `<video class="auto" muted loop playsinline preload="none" poster="${p.poster}" data-src="${p.img[0]}" aria-label="${esc(p.t)}"></video>` : `<img loading="lazy" src="${p.img[0]}" alt="${esc(p.t)}" ${st}>`;
+  return `<button class="card${p.poster ? " wide" : ""}" data-c="${p.c}" data-i="${i}"><div class="thumb">${vis}${badge}</div><h3>${esc(p.t)}</h3><small>${esc(p.s)}</small></button>`;
+}).join("");
+
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbVid = document.getElementById("lbVid");
+let set = null, idx = 0;
+function openLb(s, i){ set = s; idx = i; render(); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; lbVid.pause(); }
+function render(){
+  const u = set.img[idx];
+  if (isVid(u)) { lbImg.style.display = "none"; lbVid.style.display = ""; lbVid.poster = set.poster || ""; lbVid.src = u; }
+  else { lbVid.pause(); lbVid.style.display = "none"; lbImg.style.display = ""; lbImg.src = u; lbImg.alt = set.t; }
+  document.getElementById("lbTitle").textContent = set.t;
+  document.getElementById("lbSub").textContent = (set.s || "") + (set.img.length > 1 ? `${set.s ? "  ·  " : ""}${idx+1}/${set.img.length}` : "");
+  document.getElementById("lbDots").innerHTML = set.img.length > 1 ? set.img.map((_, k) => `<i class="${k===idx?"on":""}"></i>`).join("") : "";
+  lb.querySelector(".prev").style.display = lb.querySelector(".next").style.display = set.img.length > 1 ? "" : "none";
+}
+function step(d){ const n = set.img.length; idx = (idx + d + n) % n; render(); }
+
+grid.addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openLb(projects[+c.dataset.i], 0); });
+document.getElementById("cases").addEventListener("click", e => {
+  const s = e.target.closest(".shots"); if (!s) return;
+  const imgs = [...s.querySelectorAll("img")]; const k = Math.max(0, imgs.indexOf(e.target));
+  openLb(cases[+s.dataset.case], k);
+});
+document.getElementById("cases").addEventListener("keydown", e => {
+  const s = e.target.closest(".shots"); if (s && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openLb(cases[+s.dataset.case], 0); }
+});
+document.getElementById("filters").addEventListener("click", e => {
+  const f = e.target.dataset.f; if (!f) return;
+  document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("on", x === e.target));
+  document.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", f !== "all" && c.dataset.c !== f));
+});
+lb.querySelector(".x").onclick = closeLb;
+lb.querySelector(".prev").onclick = () => step(-1);
+lb.querySelector(".next").onclick = () => step(1);
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "ArrowLeft") step(-1);
+});
+let sx = 0;
+lb.addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive:true});
+lb.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); });
+
+const vio = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+}), {threshold:.35}) : null;
+document.querySelectorAll("video.auto").forEach(v => vio ? vio.observe(v) : (v.src = v.dataset.src));
+
+const top = document.getElementById("top");
+addEventListener("scroll", () => top.classList.toggle("scrolled", scrollY > 8), {passive:true});
+}
+</script>
+</body>
+</html>
