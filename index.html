@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hasan Güloğlu · Sosyal Medya Tasarımcısı</title>
-<meta name="claude:search" content="Sosyal medya tasarımcısı portfolyo sitesi. Girişte telefon ekranında Instagram profili gibi dizilmiş post tasarımları, ardından referans kurumlar, yana kayan öne çıkan projeler carousel'i, filtrelenebilir iş galerisi, hizmetler ve iletişim bölümü var. Beyaz zemin, koyu yazı ve turuncu vurgu rengi.">
+<meta name="claude:search" content="Sosyal medya tasarımcısı portfolyo sitesi. Girişte telefon ekranında Instagram profili gibi dizilmiş post tasarımları, ardından referans kurumlar, yana kayan öne çıkan projeler carousel'i, filtrelenebilir iş galerisi, hizmetler ve iletişim bölümü var. Sağ üstte Türkçe ve İngilizce arasında geçiş yapan dil düğmesi bulunuyor. Beyaz zemin, koyu yazı ve turuncu vurgu rengi.">
 <meta name="description" content="Hasan Güloğlu — eğitim kurumları, etkinlikler ve markalar için sosyal medya, afiş ve kurumsal tasarım.">
 <meta property="og:title" content="Hasan Güloğlu · Sosyal Medya Tasarımcısı">
 <meta property="og:description" content="Instagram postları, carousel'ler, afişler ve kurumsal tasarımlar.">
@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://hasanguloglu.github.io/">
 <meta property="og:site_name" content="Hasan Güloğlu">
 <meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://hasanguloglu.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -59,13 +60,20 @@
   .top nav a{text-decoration:none;color:var(--muted)}
   .top nav a:hover{color:var(--ink)}
   .top .btn{min-height:42px;padding:0 18px;font-size:14px}
+  .right{display:flex;align-items:center;gap:12px}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+  .lang button{font:inherit;font-size:13px;font-weight:600;min-width:38px;height:34px;border:0;border-radius:999px;background:none;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+  .lang button:hover{color:var(--ink)}
+  .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .lang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   @media (max-width:820px){.top nav{display:none}}
+  @media (max-width:420px){.brand{font-size:0;gap:0}.top .btn{padding:0 14px}}
 </style>
 <header class="top" id="top">
   <div class="wrap">
     <a href="#" class="brand"><span class="mark">HG</span>Hasan Güloğlu</a>
-    <nav><a href="#vakalar">Projeler</a><a href="#isler">Tüm işler</a><a href="#hizmetler">Hizmetler</a><a href="#hakkimda">Hakkımda</a></nav>
-    <a href="#iletisim" class="btn dark">Teklif al</a>
+    <nav><a href="#vakalar" data-i18n="nav.p">Projeler</a><a href="#isler" data-i18n="nav.w">Tüm işler</a><a href="#hizmetler" data-i18n="nav.s">Hizmetler</a><a href="#hakkimda" data-i18n="nav.a">Hakkımda</a></nav>
+    <div class="right"><div class="lang" role="group" aria-label="Dil / Language"><button type="button" data-lang="tr" aria-pressed="true">TR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a href="#iletisim" class="btn dark" data-i18n="nav.cta">Teklif al</a></div>
   </div>
 </header>
 
@@ -96,21 +104,21 @@
 <main>
 <section class="wrap hero">
   <div>
-    <div class="status"><i></i>Yeni projelere açığım</div>
-    <h1>Akışta <span>durduran</span> sosyal medya tasarımları.</h1>
-    <p>Eğitim kurumları, etkinlikler ve markalar için Instagram postları, carousel'ler, afişler ve kurumsal görseller tasarlıyorum. Net bir mesaj, tutarlı bir görünüm.</p>
+    <div class="status"><i></i><span data-i18n="hero.status">Yeni projelere açığım</span></div>
+    <h1 data-i18n="hero.h1">Akışta <span>durduran</span> sosyal medya tasarımları.</h1>
+    <p data-i18n="hero.p">Eğitim kurumları, etkinlikler ve markalar için Instagram postları, carousel'ler, afişler ve kurumsal görseller tasarlıyorum. Net bir mesaj, tutarlı bir görünüm.</p>
     <div class="cta">
-      <a href="#iletisim" class="btn dark">Projeni konuşalım →</a>
-      <a href="#vakalar" class="btn line">İşlerimi gör</a>
+      <a href="#iletisim" class="btn dark" data-i18n="hero.cta1">Projeni konuşalım →</a>
+      <a href="#vakalar" class="btn line" data-i18n="hero.cta2">İşlerimi gör</a>
     </div>
   </div>
   <div class="phone-wrap" aria-hidden="true">
     <div class="phone">
       <div class="ig-head">
         <div class="ig-ava"><b>HG</b></div>
-        <div class="ig-stats"><div><strong>11</strong>proje</div><div><strong>3</strong>alan</div><div><strong>İzmir</strong>konum</div></div>
+        <div class="ig-stats"><div><strong>11</strong><span data-i18n="ig.p">proje</span></div><div><strong>3</strong><span data-i18n="ig.f">alan</span></div><div><strong data-i18n="ig.city">İzmir</strong><span data-i18n="ig.l">konum</span></div></div>
       </div>
-      <div class="ig-name"><strong>hasanguloglu</strong><span>Sosyal medya & grafik tasarım</span></div>
+      <div class="ig-name"><strong>hasanguloglu</strong><span data-i18n="tagline">Sosyal medya & grafik tasarım</span></div>
       <div class="ig-grid" id="igGrid"></div>
     </div>
   </div>
@@ -124,8 +132,8 @@
 </style>
 <div class="clients">
   <div class="wrap">
-    <small>Tasarım yaptığım yapılar</small>
-    <ul><li>İEÜ İşletme Fakültesi</li><li>IBSEN Network</li><li>Bir-iz Dergisi</li><li>BrandCraftİEÜ</li><li>İktisat Tarihi Seminerleri</li></ul>
+    <small data-i18n="cl.t">Tasarım yaptığım yapılar</small>
+    <ul><li data-i18n="cl.1">İEÜ İşletme Fakültesi</li><li>IBSEN Network</li><li data-i18n="cl.3">Bir-iz Dergisi</li><li>BrandCraftİEÜ</li><li data-i18n="cl.5">İktisat Tarihi Seminerleri</li></ul>
   </div>
 </div>
 
@@ -159,10 +167,10 @@
 </style>
 <section class="wrap sec" id="vakalar">
   <div class="sec-head">
-    <h2>Öne çıkan projeler</h2>
-    <div class="car-nav"><button id="cPrev" aria-label="Önceki proje">←</button><span id="cCount">1 / 3</span><button id="cNext" aria-label="Sonraki proje">→</button></div>
+    <h2 data-i18n="f.h">Öne çıkan projeler</h2>
+    <div class="car-nav"><button id="cPrev" aria-label="Önceki proje" data-i18n-aria="f.prev">←</button><span id="cCount">1 / 3</span><button id="cNext" aria-label="Sonraki proje" data-i18n-aria="f.next">→</button></div>
   </div>
-  <div class="track" id="cases" tabindex="0" aria-label="Öne çıkan projeler, yana kaydırın"></div>
+  <div class="track" id="cases" tabindex="0" aria-label="Öne çıkan projeler, yana kaydırın" data-i18n-aria="f.track"></div>
   <div class="progress"><i id="cBar"></i></div>
 </section>
 
@@ -190,14 +198,14 @@
 </style>
 <section class="wrap sec" id="isler">
   <div class="sec-head">
-    <h2>Tüm işler</h2>
-    <p>Sosyal medyadan basılı işlere ve logolara kadar seçili tasarımlar.</p>
+    <h2 data-i18n="w.h">Tüm işler</h2>
+    <p data-i18n="w.p">Sosyal medyadan basılı işlere ve logolara kadar seçili tasarımlar.</p>
   </div>
   <div class="filters" id="filters">
-    <button class="on" data-f="all">Tümü</button>
-    <button data-f="sosyal">Sosyal Medya</button>
-    <button data-f="basili">Afiş & Basılı</button>
-    <button data-f="kimlik">Logo, Dergi & Kurumsal</button>
+    <button class="on" data-f="all" data-i18n="w.all">Tümü</button>
+    <button data-f="sosyal" data-i18n="w.soc">Sosyal Medya</button>
+    <button data-f="basili" data-i18n="w.print">Afiş & Basılı</button>
+    <button data-f="kimlik" data-i18n="w.brand">Logo, Dergi & Kurumsal</button>
   </div>
   <div class="grid" id="grid"></div>
 </section>
@@ -216,16 +224,16 @@
 </style>
 <section class="wrap sec" id="hizmetler">
   <div class="sec-head">
-    <h2>Neler tasarlıyorum?</h2>
-    <p>Tek bir duyuru da olabilir, düzenli bir içerik akışı da. İhtiyacınıza göre birlikte planlarız.</p>
+    <h2 data-i18n="s.h">Neler tasarlıyorum?</h2>
+    <p data-i18n="s.p">Tek bir duyuru da olabilir, düzenli bir içerik akışı da. İhtiyacınıza göre birlikte planlarız.</p>
   </div>
   <div class="svc">
-    <div><span class="n">01</span><h3>Instagram postları</h3><p>Tek görselli postlar, carousel'ler, duyuru ve etkinlik görselleri.</p></div>
-    <div><span class="n">02</span><h3>Story ve kapaklar</h3><p>Story serileri, öne çıkan kapakları ve Reels kapak görselleri.</p></div>
-    <div><span class="n">03</span><h3>Afiş ve broşür</h3><p>Etkinlik afişleri, tanıtım broşürleri, davetiye ve sertifikalar.</p></div>
-    <div><span class="n">04</span><h3>Logo ve şablon seti</h3><p>Logo, renk paleti ve Canva'da düzenlenebilir sosyal medya şablonları.</p></div>
+    <div><span class="n">01</span><h3 data-i18n="s.1h">Instagram postları</h3><p data-i18n="s.1p">Tek görselli postlar, carousel'ler, duyuru ve etkinlik görselleri.</p></div>
+    <div><span class="n">02</span><h3 data-i18n="s.2h">Story ve kapaklar</h3><p data-i18n="s.2p">Story serileri, öne çıkan kapakları ve Reels kapak görselleri.</p></div>
+    <div><span class="n">03</span><h3 data-i18n="s.3h">Afiş ve broşür</h3><p data-i18n="s.3p">Etkinlik afişleri, tanıtım broşürleri, davetiye ve sertifikalar.</p></div>
+    <div><span class="n">04</span><h3 data-i18n="s.4h">Logo ve şablon seti</h3><p data-i18n="s.4p">Logo, renk paleti ve Canva'da düzenlenebilir sosyal medya şablonları.</p></div>
   </div>
-  <div class="flow"><span><b>Brief</b> ile ihtiyacı konuşuruz</span><span><b>Taslak</b> sunarım</span><span><b>Revizyonla</b> netleştiririz</span><span><b>Teslim:</b> paylaşıma hazır dosyalar</span></div>
+  <div class="flow"><span data-i18n="fl.1"><b>Brief</b> ile ihtiyacı konuşuruz</span><span data-i18n="fl.2"><b>Taslak</b> sunarım</span><span data-i18n="fl.3"><b>Revizyonla</b> netleştiririz</span><span data-i18n="fl.4"><b>Teslim:</b> paylaşıma hazır dosyalar</span></div>
 </section>
 
 <style>
@@ -239,18 +247,18 @@
 </style>
 <section class="wrap sec" id="hakkimda">
   <div class="about">
-    <div><p class="kicker">Hakkımda</p><h2>Merhaba, ben Hasan.</h2></div>
+    <div><p class="kicker" data-i18n="a.k">Hakkımda</p><h2 data-i18n="a.h">Merhaba, ben Hasan.</h2></div>
     <div>
-      <p>2022'den beri araştırma görevlisiyim; 2024'ten bu yana İzmir Ekonomi Üniversitesi İşletme Fakültesi'nde çalışıyorum. Bir yandan da Ege Üniversitesi'nde İktisat Tarihi alanında doktoramı sürdürüyorum.</p>
-      <p>Akademik işlerin yanında fakültenin görsel iletişiminde aktif rol alıyorum: seminer duyurularından etkinlik afişlerine, logo çalışmalarından fakülte dergisi Bir-iz'e kadar pek çok işin tasarımını üstlendim. Farklı AB projelerinde görev almak da bana çok paydaşlı ekiplerle, uluslararası bir dille ve sıkı takvimlerle çalışmayı öğretti.</p>
-      <p>Bu deneyimi şimdi serbest projelerde değerlendiriyorum. Küçük işletmelerin, girişimlerin ve etkinliklerin sosyal medyada düzenli, tutarlı ve dikkat çekici görünmesine yardım ediyorum.</p>
+      <p data-i18n="a.p1">2022'den beri araştırma görevlisiyim; 2024'ten bu yana İzmir Ekonomi Üniversitesi İşletme Fakültesi'nde çalışıyorum. Bir yandan da Ege Üniversitesi'nde İktisat Tarihi alanında doktoramı sürdürüyorum.</p>
+      <p data-i18n="a.p2">Akademik işlerin yanında fakültenin görsel iletişiminde aktif rol alıyorum: seminer duyurularından etkinlik afişlerine, logo çalışmalarından fakülte dergisi Bir-iz'e kadar pek çok işin tasarımını üstlendim. Farklı AB projelerinde görev almak da bana çok paydaşlı ekiplerle, uluslararası bir dille ve sıkı takvimlerle çalışmayı öğretti.</p>
+      <p data-i18n="a.p3">Bu deneyimi şimdi serbest projelerde değerlendiriyorum. Küçük işletmelerin, girişimlerin ve etkinliklerin sosyal medyada düzenli, tutarlı ve dikkat çekici görünmesine yardım ediyorum.</p>
       <ul>
-        <li>İzmir Ekonomi Üniversitesi<span>Araştırma Görevlisi · 2024–</span></li>
-        <li>Araştırma görevliliği<span>2022'den beri</span></li>
-        <li>Ege Üniversitesi<span>İktisat Tarihi · Doktora (devam)</span></li>
-        <li>AB projeleri<span>Proje ekiplerinde görev</span></li>
-        <li>Bir-iz Dergisi<span>Genel Yayın Yönetmeni</span></li>
-        <li>Araçlar<span>Canva</span></li>
+        <li data-i18n="a.l1">İzmir Ekonomi Üniversitesi<span>Araştırma Görevlisi · 2024–</span></li>
+        <li data-i18n="a.l2">Araştırma görevliliği<span>2022'den beri</span></li>
+        <li data-i18n="a.l3">Ege Üniversitesi<span>İktisat Tarihi · Doktora (devam)</span></li>
+        <li data-i18n="a.l4">AB projeleri<span>Proje ekiplerinde görev</span></li>
+        <li data-i18n="a.l5">Bir-iz Dergisi<span>Genel Yayın Yönetmeni</span></li>
+        <li data-i18n="a.l6">Araçlar<span>Canva</span></li>
       </ul>
     </div>
   </div>
@@ -274,16 +282,16 @@
 <section class="contact" id="iletisim">
   <div class="wrap">
     <div>
-      <h2>Bir sonraki postunuzu birlikte tasarlayalım.</h2>
-      <p>Projenizi, tarihinizi ve aklınızdaki tarzı kısaca yazın; size dönüş yapayım.</p>
+      <h2 data-i18n="c.h">Bir sonraki postunuzu birlikte tasarlayalım.</h2>
+      <p data-i18n="c.p">Projenizi, tarihinizi ve aklınızdaki tarzı kısaca yazın; size dönüş yapayım.</p>
     </div>
     <div class="links">
-      <a class="btn" href="mailto:ac.hasanguloglu@gmail.com?subject=Tasar%C4%B1m%20projesi">ac.hasanguloglu@gmail.com <span>→</span></a>
+      <a class="btn" id="mail" href="mailto:ac.hasanguloglu@gmail.com?subject=Tasar%C4%B1m%20projesi">ac.hasanguloglu@gmail.com <span>→</span></a>
       <a class="btn ghost" href="https://instagram.com/hasanguloglu" target="_blank" rel="noopener">Instagram · @hasanguloglu <span>↗</span></a>
     </div>
   </div>
 </section>
-<footer><div class="wrap"><span>© 2026 Hasan Güloğlu</span><span>Sosyal medya & grafik tasarım · İzmir</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Hasan Güloğlu</span><span data-i18n="foot">Sosyal medya & grafik tasarım · İzmir</span></div></footer>
 
 <style>
   .lb{position:fixed;inset:0;background:rgba(18,18,18,.95);z-index:50;display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px}
@@ -302,68 +310,128 @@
   .dots i.on{background:#fff}
   @media (max-width:560px){.lb .prev,.lb .next{top:auto;bottom:16px;transform:none}}
 </style>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Görsel önizleme">
-  <button class="x" aria-label="Kapat">✕</button>
-  <button class="prev" aria-label="Önceki">‹</button>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Görsel önizleme" data-i18n-aria="lb.dlg">
+  <button class="x" aria-label="Kapat" data-i18n-aria="lb.x">✕</button>
+  <button class="prev" aria-label="Önceki" data-i18n-aria="lb.prev">‹</button>
   <img id="lbImg" alt="">
   <video id="lbVid" controls autoplay muted loop playsinline style="display:none"></video>
   <div class="cap"><b id="lbTitle"></b><span id="lbSub"></span><div class="dots" id="lbDots"></div></div>
-  <button class="next" aria-label="Sonraki">›</button>
+  <button class="next" aria-label="Sonraki" data-i18n-aria="lb.next">›</button>
 </div>
 
 <script>
 {
+const EN = {
+  "nav.p":"Projects","nav.w":"All work","nav.s":"Services","nav.a":"About","nav.cta":"Get a quote",
+  "hero.status":"Available for new projects",
+  "hero.h1":"Social media designs that <span>stop</span> the scroll.",
+  "hero.p":"I design Instagram posts, carousels, posters and brand visuals for educational institutions, events and brands. A clear message, a consistent look.",
+  "hero.cta1":"Let’s talk about your project →","hero.cta2":"See my work",
+  "ig.p":"projects","ig.f":"fields","ig.city":"Izmir","ig.l":"based in","tagline":"Social media & graphic design",
+  "cl.t":"Organisations I’ve designed for","cl.1":"IUE Faculty of Business","cl.3":"Bir-iz Magazine","cl.5":"Economic History Seminars",
+  "f.h":"Featured projects","f.prev":"Previous project","f.next":"Next project","f.track":"Featured projects, scroll sideways",
+  "w.h":"All work","w.p":"Selected designs, from social media to print and logos.",
+  "w.all":"All","w.soc":"Social media","w.print":"Posters & print","w.brand":"Logo, editorial & branding",
+  "s.h":"What I design","s.p":"A single announcement or a steady stream of content — we’ll plan it around what you need.",
+  "s.1h":"Instagram posts","s.1p":"Single-image posts, carousels, announcements and event visuals.",
+  "s.2h":"Stories & covers","s.2p":"Story series, highlight covers and Reels cover images.",
+  "s.3h":"Posters & brochures","s.3p":"Event posters, promotional brochures, invitations and certificates.",
+  "s.4h":"Logo & template kit","s.4p":"Logo, colour palette and social media templates you can edit in Canva.",
+  "fl.1":"<b>Brief:</b> we talk through what you need","fl.2":"<b>Draft:</b> I present a direction","fl.3":"<b>Revisions:</b> we refine it together","fl.4":"<b>Delivery:</b> files ready to post",
+  "a.k":"About","a.h":"Hi, I’m Hasan.",
+  "a.p1":"I’ve been a research assistant since 2022, and since 2024 I’ve been working at the Faculty of Business at Izmir University of Economics. Alongside this, I’m pursuing a PhD in Economic History at Ege University.",
+  "a.p2":"Beyond my academic work, I play an active role in the faculty’s visual communication — from seminar announcements and event posters to logos and the faculty magazine, Bir-iz. Working on several EU projects has also taught me how to collaborate with multi-stakeholder teams, communicate across borders and deliver on tight timelines.",
+  "a.p3":"Now I bring this experience to freelance work, helping small businesses, start-ups and events look consistent, polished and eye-catching on social media.",
+  "a.l1":"Izmir University of Economics<span>Research Assistant · 2024–</span>",
+  "a.l2":"Research assistant<span>Since 2022</span>",
+  "a.l3":"Ege University<span>Economic History · PhD (ongoing)</span>",
+  "a.l4":"EU projects<span>Project team member</span>",
+  "a.l5":"Bir-iz Magazine<span>Editor-in-Chief</span>",
+  "a.l6":"Tools<span>Canva</span>",
+  "c.h":"Let’s design your next post together.","c.p":"Tell me a little about your project, your timeline and the style you have in mind, and I’ll get back to you.",
+  "foot":"Social media & graphic design · Izmir",
+  "lb.dlg":"Image preview","lb.x":"Close","lb.prev":"Previous","lb.next":"Next",
+};
+const UI = {
+  tr:{imgs:n=>`${n} görsel`, open:t=>`${t} görsellerini aç`, title:"Hasan Güloğlu · Sosyal Medya Tasarımcısı", mail:"Tasar%C4%B1m%20projesi"},
+  en:{imgs:n=>`${n} images`, open:t=>`Open ${t} images`, title:"Hasan Güloğlu · Social Media Designer", mail:"Design%20project"},
+};
+
 const projects = [
-  {t:"IBSEN Global Seminars", s:"Instagram post serisi", c:"sosyal", img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"]},
-  {t:"Neurodiversity at the Workplace", s:"Instagram postu", c:"sosyal", img:["img/czu-neurodiversity.jpg"]},
-  {t:"Precalculus Dersi Başlıyor", s:"Instagram duyurusu", c:"sosyal", img:["img/precalculus.jpg"]},
-  {t:"Bir-iz 8. Sayı Ekip Çağrısı", s:"Instagram postu", c:"sosyal", img:["img/biriz-cagri.jpg"]},
-  {t:"Bir-iz Söyleşi Duyurusu", s:"Instagram postu", c:"sosyal", img:["img/biriz-insta.jpg"]},
-  {t:"BUS495 Ders Afişleri", s:"Afiş serisi", c:"basili", img:["img/bus495-3.jpg","img/bus495-2.jpg","img/bus495-1.jpg"]},
-  {t:"BrandCraftİEÜ 2026", s:"Etkinlik afişi", c:"basili", img:["img/brandcraft-2026.jpg"]},
-  {t:"Dönem Sonu Etkinliği", s:"Etkinlik duyurusu", c:"basili", img:["img/donem-sonu-etkinligi.jpg"]},
-  {t:"Bir-iz Dergisi · Sayı 7", s:"Dergi kapağı ve editoryal tasarım", c:"kimlik", img:["img/biriz-dergi-kapak.jpg"]},
-  {t:"İktisat Tarihi Seminerleri", s:"Logo tasarımı", c:"kimlik", img:["img/logo-iktisat.jpg","img/logo-iktisat-yatay.jpg"], fit:"contain"},
-  {t:"BrandCraftİEÜ 2027", s:"Ekran animasyonu", c:"kimlik", img:["img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", fit:"center"},
+  {t:"IBSEN Global Seminars", s:"Instagram post serisi", c:"sosyal", img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"], en:{s:"Instagram post series"}},
+  {t:"Neurodiversity at the Workplace", s:"Instagram postu", c:"sosyal", img:["img/czu-neurodiversity.jpg"], en:{s:"Instagram post"}},
+  {t:"Precalculus Dersi Başlıyor", s:"Instagram duyurusu", c:"sosyal", img:["img/precalculus.jpg"], en:{t:"Precalculus Course Launch", s:"Instagram announcement"}},
+  {t:"Bir-iz 8. Sayı Ekip Çağrısı", s:"Instagram postu", c:"sosyal", img:["img/biriz-cagri.jpg"], en:{t:"Bir-iz Issue 8 Team Call", s:"Instagram post"}},
+  {t:"Bir-iz Söyleşi Duyurusu", s:"Instagram postu", c:"sosyal", img:["img/biriz-insta.jpg"], en:{t:"Bir-iz Interview Announcement", s:"Instagram post"}},
+  {t:"BUS495 Ders Afişleri", s:"Afiş serisi", c:"basili", img:["img/bus495-3.jpg","img/bus495-2.jpg","img/bus495-1.jpg"], en:{t:"BUS495 Course Posters", s:"Poster series"}},
+  {t:"BrandCraftİEÜ 2026", s:"Etkinlik afişi", c:"basili", img:["img/brandcraft-2026.jpg"], en:{s:"Event poster"}},
+  {t:"Dönem Sonu Etkinliği", s:"Etkinlik duyurusu", c:"basili", img:["img/donem-sonu-etkinligi.jpg"], en:{t:"End-of-Term Event", s:"Event announcement"}},
+  {t:"Bir-iz Dergisi · Sayı 7", s:"Dergi kapağı ve editoryal tasarım", c:"kimlik", img:["img/biriz-dergi-kapak.jpg"], en:{t:"Bir-iz Magazine · Issue 7", s:"Magazine cover & editorial design"}},
+  {t:"İktisat Tarihi Seminerleri", s:"Logo tasarımı", c:"kimlik", img:["img/logo-iktisat.jpg","img/logo-iktisat-yatay.jpg"], fit:"contain", en:{t:"Economic History Seminars", s:"Logo design"}},
+  {t:"BrandCraftİEÜ 2027", s:"Ekran animasyonu", c:"kimlik", img:["img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", fit:"center", en:{s:"Screen animation"}},
 ];
 
 const cases = [
   {t:"Bir-iz Dergisi", lead:"İşletme Fakültesi öğrencilerinin çıkardığı dergi. 7. sayı \"Yapay Zeka ve İnsan\" temasıyla yayımlandı.",
    d:[["İhtiyaç","Dergiye kimlik kazandıracak kapak ve sayfa düzeni, sosyal medyada sayıyı duyuracak postlar"],["Rolüm","Genel yayın yönetmeni; kapak, iç sayfa ve Instagram tasarımları"],["Çıktılar","120+ sayfalık dergi, söyleşi duyuruları, yeni sayı ekip çağrısı"]],
-   tags:["Editoryal","Instagram","Kapak"], img:["img/biriz-dergi-kapak.jpg","img/biriz-insta.jpg","img/biriz-cagri.jpg"]},
+   tags:["Editoryal","Instagram","Kapak"], img:["img/biriz-dergi-kapak.jpg","img/biriz-insta.jpg","img/biriz-cagri.jpg"],
+   en:{t:"Bir-iz Magazine", lead:"A magazine produced by students of the Faculty of Business. Issue 7 was published on the theme “AI and Humanity”.",
+     d:[["Brief","A cover and layout that give the magazine its own identity, plus posts announcing each issue on social media"],["My role","Editor-in-chief; cover, inner pages and Instagram design"],["Deliverables","A 120+ page magazine, interview announcements and a call for the next issue’s team"]],
+     tags:["Editorial","Instagram","Cover"]}},
   {t:"BrandCraftİEÜ", lead:"Liseler arası pazarlama simülasyonu etkinliği için kampanya görselleri.",
    d:[["İhtiyaç","Lise öğrencilerine hitap eden, enerjik ve akılda kalan bir etkinlik dili"],["Rolüm","Afiş ve kampüs ekranları için hareketli görsel tasarımı"],["Çıktılar","2026 etkinlik afişi, 2027 ekran animasyonu"]],
-   tags:["Etkinlik","Afiş","Animasyon"], img:["img/brandcraft-2026.jpg","img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", cols:"minmax(0,1fr) minmax(0,2.4fr)"},
+   tags:["Etkinlik","Afiş","Animasyon"], img:["img/brandcraft-2026.jpg","img/brandcraft-ekran.mp4"], poster:"img/brandcraft-ekran.jpg", cols:"minmax(0,1fr) minmax(0,2.4fr)",
+   en:{lead:"Campaign visuals for a marketing simulation competition between high schools.",
+     d:[["Brief","An energetic, memorable event identity that speaks to high school students"],["My role","Poster design and motion graphics for campus screens"],["Deliverables","2026 event poster and 2027 screen animation"]],
+     tags:["Event","Poster","Animation"]}},
   {t:"IBSEN Global Seminars", lead:"Uluslararası üniversite ağı IBSEN'in çevrim içi seminer ve atölye serisi.",
    d:[["İhtiyaç","Çok sayıda konuşmacı, tarih ve partner logosunu tek bakışta okunur kılmak"],["Rolüm","Instagram post serisinin tasarımı"],["Çıktılar","Seminer ve girişimcilik atölyesi duyuruları"]],
-   tags:["Instagram","Seri","İngilizce"], img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"]},
+   tags:["Instagram","Seri","İngilizce"], img:["img/ibsen-global-1.jpg","img/ibsen-global-2.jpg"],
+   en:{lead:"An online seminar and workshop series by IBSEN, an international network of universities.",
+     d:[["Brief","Making many speakers, dates and partner logos readable at a glance"],["My role","Design of the Instagram post series"],["Deliverables","Seminar and entrepreneurship workshop announcements"]],
+     tags:["Instagram","Series","English"]}},
 ];
 
+let lang = "tr";
+const L = (o, k) => (lang === "en" && o.en && o.en[k] !== undefined) ? o.en[k] : o[k];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const isVid = u => u.endsWith(".mp4");
 
 document.getElementById("igGrid").innerHTML = ["czu-neurodiversity","precalculus","biriz-cagri","ibsen-global-1","brandcraft-2026","biriz-insta","ibsen-global-2","donem-sonu-etkinligi","bus495-3"]
   .map(n => `<img src="img/${n}.jpg" alt="">`).join("");
 
-document.getElementById("cases").innerHTML = cases.map((c, i) => {
-  const media = c.img.map(u => isVid(u) ? `<video class="auto" muted loop playsinline preload="none" poster="${c.poster}" data-src="${u}"></video>` : `<img loading="lazy" src="${u}" alt="">`).join("");
-  return `<article class="slide">
-    <div class="shots" style="${c.cols ? `grid-template-columns:${c.cols}` : `--n:${c.img.length}`}" data-case="${i}" role="button" tabindex="0" aria-label="${esc(c.t)} görsellerini aç">${media}</div>
-    <div class="slide-body"><h3>${esc(c.t)}</h3><div class="tags">${c.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
-    <p class="lead">${esc(c.lead)}</p>
-    <div class="meta">${c.d.map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join("")}</div>
-  </article>`;
-}).join("");
+const vio = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+}), {threshold:.35}) : null;
+const watchVideos = root => root.querySelectorAll("video.auto").forEach(v => vio ? vio.observe(v) : (v.src = v.dataset.src));
 
+/* öne çıkan projeler */
 const track = document.getElementById("cases"), cPrev = document.getElementById("cPrev"), cNext = document.getElementById("cNext");
-const slides = [...track.children];
-function curSlide(){ const x = track.scrollLeft; let best = 0, d = Infinity; slides.forEach((s, k) => { const dd = Math.abs(s.offsetLeft - track.offsetLeft - x); if (dd < d) { d = dd; best = k; } }); return best; }
-function goSlide(k){ k = Math.max(0, Math.min(slides.length - 1, k)); track.scrollTo({left: slides[k].offsetLeft - track.offsetLeft}); }
+function renderCases(){
+  const keep = track.scrollLeft;
+  track.innerHTML = cases.map((c, i) => {
+    const media = c.img.map(u => isVid(u) ? `<video class="auto" muted loop playsinline preload="none" poster="${c.poster}" data-src="${u}"></video>` : `<img loading="lazy" src="${u}" alt="">`).join("");
+    return `<article class="slide">
+      <div class="shots" style="${c.cols ? `grid-template-columns:${c.cols}` : `--n:${c.img.length}`}" data-case="${i}" role="button" tabindex="0" aria-label="${esc(UI[lang].open(L(c,"t")))}">${media}</div>
+      <div class="slide-body"><h3>${esc(L(c,"t"))}</h3><div class="tags">${L(c,"tags").map(t=>`<span>${esc(t)}</span>`).join("")}</div></div>
+      <p class="lead">${esc(L(c,"lead"))}</p>
+      <div class="meta">${L(c,"d").map(([k,v])=>`<div><b>${esc(k)}</b>${esc(v)}</div>`).join("")}</div>
+    </article>`;
+  }).join("");
+  track.scrollLeft = keep;
+  watchVideos(track);
+  syncCar();
+}
+const slides = () => [...track.children];
+function curSlide(){ const x = track.scrollLeft; let best = 0, d = Infinity; slides().forEach((s, k) => { const dd = Math.abs(s.offsetLeft - track.offsetLeft - x); if (dd < d) { d = dd; best = k; } }); return best; }
+function goSlide(k){ const ss = slides(); k = Math.max(0, Math.min(ss.length - 1, k)); track.scrollTo({left: ss[k].offsetLeft - track.offsetLeft}); }
 function syncCar(){
+  const n = slides().length; if (!n) return;
   const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-  const k = atEnd ? slides.length - 1 : curSlide();
-  document.getElementById("cCount").textContent = `${k+1} / ${slides.length}`;
-  document.getElementById("cBar").style.width = `${(k+1) / slides.length * 100}%`;
+  const k = atEnd ? n - 1 : curSlide();
+  document.getElementById("cCount").textContent = `${k+1} / ${n}`;
+  document.getElementById("cBar").style.width = `${(k+1) / n * 100}%`;
   cPrev.disabled = track.scrollLeft < 4; cNext.disabled = atEnd;
 }
 cPrev.onclick = () => goSlide(curSlide() - 1);
@@ -371,44 +439,51 @@ cNext.onclick = () => goSlide(curSlide() + 1);
 track.addEventListener("scroll", syncCar, {passive:true});
 track.addEventListener("keydown", e => { if (e.target !== track) return; if (e.key === "ArrowRight") { e.preventDefault(); cNext.click(); } if (e.key === "ArrowLeft") { e.preventDefault(); cPrev.click(); } });
 addEventListener("resize", syncCar);
-syncCar();
 
+/* tüm işler */
 const grid = document.getElementById("grid");
-grid.innerHTML = projects.map((p, i) => {
-  const st = p.fit==="contain" ? 'style="object-fit:contain;background:#fff;padding:18px"' : p.fit==="center" ? 'style="object-position:center"' : '';
-  const badge = p.poster ? '<span class="badge">▶ Video</span>' : p.img.length>1 ? `<span class="badge">${p.img.length} görsel</span>` : "";
-  const vis = p.poster ? `<video class="auto" muted loop playsinline preload="none" poster="${p.poster}" data-src="${p.img[0]}" aria-label="${esc(p.t)}"></video>` : `<img loading="lazy" src="${p.img[0]}" alt="${esc(p.t)}" ${st}>`;
-  return `<button class="card${p.poster ? " wide" : ""}" data-c="${p.c}" data-i="${i}"><div class="thumb">${vis}${badge}</div><h3>${esc(p.t)}</h3><small>${esc(p.s)}</small></button>`;
-}).join("");
+let filter = "all";
+function applyFilter(){ grid.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", filter !== "all" && c.dataset.c !== filter)); }
+function renderGrid(){
+  grid.innerHTML = projects.map((p, i) => {
+    const st = p.fit==="contain" ? 'style="object-fit:contain;background:#fff;padding:18px"' : p.fit==="center" ? 'style="object-position:center"' : '';
+    const badge = p.poster ? '<span class="badge">▶ Video</span>' : p.img.length>1 ? `<span class="badge">${UI[lang].imgs(p.img.length)}</span>` : "";
+    const vis = p.poster ? `<video class="auto" muted loop playsinline preload="none" poster="${p.poster}" data-src="${p.img[0]}" aria-label="${esc(L(p,"t"))}"></video>` : `<img loading="lazy" src="${p.img[0]}" alt="${esc(L(p,"t"))}" ${st}>`;
+    return `<button class="card${p.poster ? " wide" : ""}" data-c="${p.c}" data-i="${i}"><div class="thumb">${vis}${badge}</div><h3>${esc(L(p,"t"))}</h3><small>${esc(L(p,"s"))}</small></button>`;
+  }).join("");
+  applyFilter();
+  watchVideos(grid);
+}
+document.getElementById("filters").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.f;
+  document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("on", x === b));
+  applyFilter();
+});
 
+/* büyütme penceresi */
 const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbVid = document.getElementById("lbVid");
 let set = null, idx = 0;
 function openLb(s, i){ set = s; idx = i; render(); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
 function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; lbVid.pause(); }
 function render(){
-  const u = set.img[idx];
-  if (isVid(u)) { lbImg.style.display = "none"; lbVid.style.display = ""; lbVid.poster = set.poster || ""; lbVid.src = u; }
-  else { lbVid.pause(); lbVid.style.display = "none"; lbImg.style.display = ""; lbImg.src = u; lbImg.alt = set.t; }
-  document.getElementById("lbTitle").textContent = set.t;
-  document.getElementById("lbSub").textContent = (set.s || "") + (set.img.length > 1 ? `${set.s ? "  ·  " : ""}${idx+1}/${set.img.length}` : "");
+  const u = set.img[idx], t = L(set,"t"), s = L(set,"s") || "";
+  if (isVid(u)) { lbImg.style.display = "none"; lbVid.style.display = ""; lbVid.poster = set.poster || ""; if (lbVid.getAttribute("src") !== u) lbVid.src = u; }
+  else { lbVid.pause(); lbVid.style.display = "none"; lbImg.style.display = ""; lbImg.src = u; lbImg.alt = t; }
+  document.getElementById("lbTitle").textContent = t;
+  document.getElementById("lbSub").textContent = s + (set.img.length > 1 ? `${s ? "  ·  " : ""}${idx+1}/${set.img.length}` : "");
   document.getElementById("lbDots").innerHTML = set.img.length > 1 ? set.img.map((_, k) => `<i class="${k===idx?"on":""}"></i>`).join("") : "";
   lb.querySelector(".prev").style.display = lb.querySelector(".next").style.display = set.img.length > 1 ? "" : "none";
 }
 function step(d){ const n = set.img.length; idx = (idx + d + n) % n; render(); }
-
 grid.addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openLb(projects[+c.dataset.i], 0); });
-document.getElementById("cases").addEventListener("click", e => {
+track.addEventListener("click", e => {
   const s = e.target.closest(".shots"); if (!s) return;
-  const imgs = [...s.querySelectorAll("img")]; const k = Math.max(0, imgs.indexOf(e.target));
+  const m = [...s.querySelectorAll("img,video")]; const k = Math.max(0, m.indexOf(e.target));
   openLb(cases[+s.dataset.case], k);
 });
-document.getElementById("cases").addEventListener("keydown", e => {
+track.addEventListener("keydown", e => {
   const s = e.target.closest(".shots"); if (s && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openLb(cases[+s.dataset.case], 0); }
-});
-document.getElementById("filters").addEventListener("click", e => {
-  const f = e.target.dataset.f; if (!f) return;
-  document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("on", x === e.target));
-  document.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", f !== "all" && c.dataset.c !== f));
 });
 lb.querySelector(".x").onclick = closeLb;
 lb.querySelector(".prev").onclick = () => step(-1);
@@ -424,11 +499,27 @@ let sx = 0;
 lb.addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive:true});
 lb.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); });
 
-const vio = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
-  const v = e.target;
-  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
-}), {threshold:.35}) : null;
-document.querySelectorAll("video.auto").forEach(v => vio ? vio.observe(v) : (v.src = v.dataset.src));
+/* dil */
+const TR = {}, TRA = {};
+document.querySelectorAll("[data-i18n]").forEach(el => TR[el.dataset.i18n] = el.innerHTML);
+document.querySelectorAll("[data-i18n-aria]").forEach(el => TRA[el.dataset.i18nAria] = el.getAttribute("aria-label"));
+function setLang(l, save){
+  lang = l === "en" ? "en" : "tr";
+  document.documentElement.lang = lang;
+  document.title = UI[lang].title;
+  document.querySelectorAll("[data-i18n]").forEach(el => { const k = el.dataset.i18n; el.innerHTML = lang === "en" && EN[k] ? EN[k] : TR[k]; });
+  document.querySelectorAll("[data-i18n-aria]").forEach(el => { const k = el.dataset.i18nAria; el.setAttribute("aria-label", lang === "en" && EN[k] ? EN[k] : TRA[k]); });
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  document.getElementById("mail").href = `mailto:ac.hasanguloglu@gmail.com?subject=${UI[lang].mail}`;
+  renderCases(); renderGrid();
+  if (lb.classList.contains("open")) render();
+  if (save) { try { localStorage.setItem("lang", lang); } catch (e) {} }
+}
+document.querySelector(".lang").addEventListener("click", e => { const b = e.target.closest("button[data-lang]"); if (b && b.dataset.lang !== lang) setLang(b.dataset.lang, true); });
+let start = new URLSearchParams(location.search).get("lang");
+if (!start) { try { start = localStorage.getItem("lang"); } catch (e) {} }
+if (!start) start = (navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en";
+setLang(start, false);
 
 const top = document.getElementById("top");
 addEventListener("scroll", () => top.classList.toggle("scrolled", scrollY > 8), {passive:true});
